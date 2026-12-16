@@ -460,6 +460,12 @@ Band External Rotation (No-Money)|Shoulders|Band|r|Elbows tucked at 90°, palms 
 TRX Push-Up|Chest|TRX|r|Hands in the straps, body straight. Lower and push up, letting the shoulder blades move freely, and finish each rep with a push-plus.|
 Bottoms-Up Kettlebell Carry|Full body|Kettlebell|t|Hold a light kettlebell upside down at shoulder height, elbow under the wrist, and walk tall. Builds shoulder stability.|
 Foam Roller Snow Angel|Mobility|Foam roller|t|Lie lengthwise on a foam roller and slowly slide the arms from your sides towards overhead like a snow angel. Opens a tight chest.|
+Two-Hand Landmine Press|Shoulders|Landmine|r|Stand facing the end of the bar, hold it with both hands at chest height and press up and forward. Ribs down; let the shoulder blades rotate up.|
+Standing Cable Chest Press|Chest|Cable|r|Stand between two cables set at chest height, staggered stance, and press both handles forward and together. Shoulders stay down. A horizontal press without a bench.|
+Med Ball Chest Pass|Chest|Other|r|Light ball (2–4 kg). Stand a step from a wall, pass it hard from the chest and catch it softly. Fast and crisp; stop before you tire.|
+Med Ball Rotational Scoop Toss|Core|Other|r|Side-on to a wall, load the back hip and throw the ball with a hip turn while the arms just guide it. Power from the hips, easy on the shoulders.|
+Plank Shoulder Tap|Core|Bodyweight|r|High plank with feet wide. Tap the opposite shoulder without the hips rocking. Builds shoulder and trunk stability.|
+Battle Rope Waves|Full body|Other|t|Athletic stance, ribs down, make small, fast alternating waves from the shoulders. Keep the waves low and controlled.|
 Chin Tuck|Mobility|Bodyweight|r|Glide the head straight back into a double chin and hold 3 s. Resets a forward-head posture.|
 Supine Spinal Twist|Mobility|Bodyweight|t|On your back, let both knees drop to one side while the shoulders stay down. Breathe slowly.|
 Knees-to-Chest Hold|Mobility|Bodyweight|t|On your back, hug both knees in and let the lower back relax into the floor.|
@@ -538,38 +544,41 @@ const defRoutines=()=>[
 {id:'m4',name:'Evening wind-down',focus:'Slow stretches and breathing to relax the back before bed.',gap:5,moves:[RM('Crocodile Breathing',90),RM('Knees-to-Chest Hold',45),RM('Supine Spinal Twist',45,1),RM('Supine Figure-4 Stretch',45,1),RM('Supine Hamstring Floss',30,1),RM("Child's Pose with Lat Reach",45)]},
 {id:'m5',name:'Pre-lift warm-up',focus:'Five minutes before any gym session.',gap:3,moves:[RM('Cat-Cow',45),RM("World's Greatest Stretch",30,1),RM('Band Pull-Apart',30),RM('Scapular Push-Up',30),RM('Glute Bridge',45),RM('Ankle Dorsiflexion Rock',30,1)]}];
 const UPPER2=()=>[
-{id:'u2a',name:'Upper A2 · Push & Pull',day:'Tue',focus:'Variation A: landmine and standing cable pressing paired with pulldowns and rows. No bench pressing, nothing hanging.',items:[
+{id:'u2a',name:'Upper A2 · Push & Pull',day:'Tue',focus:'Variation A: two-arm landmine and cable pressing paired with pulldowns and rows, med-ball power, plank stability and a heavy carry. No bench, nothing hanging.',items:[
  {ex:N('Foam Roller Thoracic Extension'),block:'Prep',sets:1,target:'3 levels × 5',cue:'Roller under the upper back, breathe out as you extend over it.'},
  {ex:N('Band External Rotation (No-Money)'),block:'Prep',sets:2,target:'15',ss:true,cue:'Light band. Shoulder blades down and back, elbows stay tucked.'},
- {ex:N('Scapular Push-Up'),block:'Prep',sets:2,target:'12',cue:'Arms straight; only the shoulder blades move.'},
- {ex:N('Half-Kneeling Landmine Press'),block:'Main pair · push',sets:4,target:'8–12 / side',ss:true,cue:'Reach long at the top so the shoulder blade wraps around the ribs. Add load when all sets reach 12 with 2 reps in reserve.'},
+ {ex:N('Bear Crawl'),block:'Prep',sets:2,target:'20 s',secs:20,cue:'Knees an inch off the floor, back flat, small steps forwards and backwards. Push the floor away.'},
+ {ex:N('Med Ball Chest Pass'),block:'Power',sets:3,target:'8',ss:true,cue:'Light ball, fast hands, full rest between sets. Power first while you are fresh.'},
+ {ex:N('Med Ball Rotational Scoop Toss'),block:'Power',sets:3,target:'6 / side',cue:'Drive from the back hip; the arms only guide.'},
+ {ex:N('Two-Hand Landmine Press'),block:'Main pair · push',sets:4,target:'8–12',ss:true,cue:'Press up and forward, reach long at the top. Add load when all sets reach 12 with 2 reps in reserve.'},
  {ex:N('Neutral-Grip Lat Pulldown'),block:'Main pair · pull',sets:4,target:'8–12',cue:'Shoulders down away from the ears first, then pull to the upper chest. Full stretch at the top without pinching.'},
- {ex:N('Single-Arm Cable Press'),block:'Second pair · push',sets:3,target:'10–12 / side',ss:true,cue:'Standing, staggered stance, cable at chest height. Press forward and let the shoulder blade follow; the trunk doesn’t twist.'},
+ {ex:N('Standing Cable Chest Press'),block:'Second pair · push',sets:3,target:'10–12',ss:true,cue:'Staggered stance, press forward and together, let the shoulder blades follow.'},
  {ex:N('Chest-Supported Row (Neutral Grip)'),block:'Second pair · pull',sets:3,target:'10–12',cue:'Let the shoulder blades spread at the bottom, squeeze back at the top, no shrug.'},
- {ex:N('Doorway Pec Stretch'),block:'Chest opener',sets:3,target:'30 s',secs:30,cue:'Forearm below shoulder height, gentle. Do it between the second-pair sets.'},
- {ex:N('Cable Lateral Raise'),block:'Shoulders',sets:3,target:'12–15',ss:true,cue:'Stop at shoulder height.'},
+ {ex:N('Doorway Pec Stretch'),block:'Chest opener',sets:2,target:'30 s',secs:30,cue:'Forearm below shoulder height, gentle.'},
+ {ex:N('Dumbbell Lateral Raise'),block:'Shoulders',sets:3,target:'12–15',ss:true,cue:'Both arms, lead with the elbows, stop at shoulder height.'},
  {ex:N('Cable Y-Raise'),block:'Shoulders',sets:3,target:'12',cue:'Thumbs up, shoulders away from the ears.'},
- {ex:N('Serratus Cable Punch'),block:'Serratus',sets:3,target:'12 / side',cue:'Punch by spreading the shoulder blade, not by twisting the trunk.'},
- {ex:N('Overhead Cable Extension'),block:'Arms',sets:3,target:'12–15',ss:true,cue:'Ribs down; stop the stretch before the shoulder pinches.'},
- {ex:N('Hammer Curl'),block:'Arms',sets:3,target:'10–12',cue:''},
- {ex:N('Suitcase Carry'),block:'Carry',sets:3,target:'40 s / side',secs:40,cue:'Heavy, walk tall, the loaded shoulder stays level.'}]},
-{id:'u2b',name:'Upper B2 · Push & Pull',day:'Fri',focus:'Variation B: push-ups and standing landmine pressing paired with single-arm pulldowns and rows, plus rear delts and rotator cuff.',items:[
+ {ex:N('Plank Shoulder Tap'),block:'Stability',sets:3,target:'10 / side',cue:'Feet wide, hips still, push the floor away with the standing arm.'},
+ {ex:N('Overhead Cable Extension'),block:'Arms',sets:3,target:'12–15',ss:true,cue:'Rope, ribs down; stop the stretch before the shoulder pinches.'},
+ {ex:N('Hammer Curl'),block:'Arms',sets:3,target:'10–12',cue:'Both arms together.'},
+ {ex:N("Farmer's Carry"),block:'Carry',sets:3,target:'40 s',secs:40,cue:'Heavy, shoulders down and back, walk tall.'}]},
+{id:'u2b',name:'Upper B2 · Push & Pull',day:'Fri',focus:'Variation B: push-ups and cable flys paired with pulldowns and cable rows, battle-rope power, rear delts, rotator cuff and bodyweight stability.',items:[
  {ex:N('Thoracic Open Book'),block:'Prep',sets:1,target:'8 / side',cue:'Slow, follow the hand with your eyes, breathe out as you open.'},
  {ex:N('Wall Slide'),block:'Prep',sets:2,target:'10',ss:true,cue:'Ribs down, slide up into a Y.'},
- {ex:N('Band Pull-Apart'),block:'Prep',sets:2,target:'15',cue:''},
- {ex:N('TRX Push-Up'),block:'Main pair · push',sets:4,target:'8–15',ss:true,cue:'Walk the feet back to make it harder. Finish every rep with a push-plus. If the straps feel unstable on the collarbone, use push-ups with hands on a bar or box.'},
- {ex:N('Single-Arm Cable Pulldown (Half-Kneeling)'),block:'Main pair · pull',sets:4,target:'10–12 / side',cue:'Let the arm stretch long at the top, then pull the elbow down to the ribs.'},
- {ex:N('Standing Landmine Press'),block:'Second pair · push',sets:3,target:'8–10 / side',ss:true,cue:'Staggered stance, press up and forward. After two pain-free weeks at 10 reps, swap to the half-kneeling single-arm dumbbell press.'},
- {ex:N('Single-Arm Cable Row'),block:'Second pair · pull',sets:3,target:'10–12 / side',cue:'Reach forward and let the shoulder blade glide, then row to the hip and squeeze.'},
+ {ex:N('Band Pull-Apart'),block:'Prep',sets:2,target:'15',cue:'Fast apart, slow back.'},
+ {ex:N('Battle Rope Waves'),block:'Power',sets:4,target:'20 s',secs:20,cue:'Small, fast waves; 40 s rest. Stop if the collarbone complains.'},
+ {ex:N('TRX Push-Up'),block:'Main pair · push',sets:4,target:'8–15',ss:true,cue:'Walk the feet back to make it harder. Finish every rep with a push-plus. If the straps feel unstable, use hands on a bar or box.'},
+ {ex:N('Underhand Lat Pulldown'),block:'Main pair · pull',sets:4,target:'8–12',cue:'Palms facing you, shoulder width. Shoulders down first, elbows to the ribs.'},
+ {ex:N('Low-to-High Cable Fly'),block:'Second pair · push',sets:3,target:'12–15',ss:true,cue:'Both arms, soft elbows, sweep up to chin height. Upper chest without a bench.'},
+ {ex:N('Seated Cable Row (Close Grip)'),block:'Second pair · pull',sets:3,target:'10–12',cue:'Reach forward and let the shoulder blades spread, then pull to the belly button and squeeze.'},
  {ex:N('Dumbbell Pullover'),block:'Loaded stretch',sets:3,target:'12',cue:'Slow 3-second stretch with ribs down; opens lats and chest.'},
- {ex:N('Incline Y-Raise'),block:'Scapula',sets:3,target:'10',ss:true,cue:'Light, thumbs up, 2-second pause.'},
- {ex:N('Side-Lying External Rotation'),block:'Scapula',sets:3,target:'12–15',cue:'Towel under the elbow, slow.'},
+ {ex:N('Incline Y-Raise'),block:'Scapula',sets:3,target:'10',ss:true,cue:'Both arms, light, thumbs up, 2-second pause.'},
+ {ex:N('Band External Rotation (No-Money)'),block:'Scapula',sets:3,target:'15',cue:'Both arms together, slow.'},
  {ex:N('Cable Face Pull (Rope)'),block:'Rear delts',sets:3,target:'15',cue:'Pull to the forehead and rotate the thumbs back.'},
- {ex:N('Bayesian Cable Curl'),block:'Arms',sets:3,target:'10–12',ss:true,cue:''},
- {ex:N('Cable Tricep Kickback'),block:'Arms',sets:3,target:'12–15',cue:''},
- {ex:N('Plank'),block:'Core',sets:3,target:'30–45 s',secs:30,cue:'Squeeze glutes, ribs down, push the floor away.'}]}];
+ {ex:N('Side Plank'),block:'Stability',sets:2,target:'30–45 s / side',secs:30,cue:'Elbow under the shoulder, push the floor away, hips high.'},
+ {ex:N('Cable Curl'),block:'Arms',sets:3,target:'10–12',ss:true,cue:''},
+ {ex:N('Tricep Rope Pushdown'),block:'Arms',sets:3,target:'12–15',cue:''}]}];
 const ROUT6=()=>({id:'m6',name:'Shoulder & chest opener',focus:'For a tight chest and stiff shoulder blades. Do it 3–4 times a week, after upper-body days or on rest days.',gap:5,moves:[RM('Foam Roller Snow Angel',60),RM('Doorway Pec Stretch',45,1),RM('Thread the Needle',30,1),RM('Thoracic Open Book',30,1),RM('Wall Slide',60),RM("Child's Pose with Lat Reach",30,1)]});
-const MIGR=[['upper3',p=>{UPPER2().forEach(n=>{const o=p.plans.find(x=>x.id===n.id);if(o){o.name=n.name;o.focus=n.focus;o.items=n.items}})}],['upper2',p=>{const ids=new Set(p.plans.map(x=>x.id));let added=false;UPPER2().forEach(n=>{if(!ids.has(n.id)){p.plans.push(n);added=true}});if(added)p.offerUpper2=true}],['rout6',p=>{if(!p.routines.some(r=>r.id==='m6'))p.routines.push(ROUT6())}]];
+const MIGR=[['upper4',p=>{UPPER2().forEach(n=>{const o=p.plans.find(x=>x.id===n.id);if(o){o.name=n.name;o.focus=n.focus;o.items=n.items}})}],['upper3',p=>{UPPER2().forEach(n=>{const o=p.plans.find(x=>x.id===n.id);if(o){o.name=n.name;o.focus=n.focus;o.items=n.items}})}],['upper2',p=>{const ids=new Set(p.plans.map(x=>x.id));let added=false;UPPER2().forEach(n=>{if(!ids.has(n.id)){p.plans.push(n);added=true}});if(added)p.offerUpper2=true}],['rout6',p=>{if(!p.routines.some(r=>r.id==='m6'))p.routines.push(ROUT6())}]];
 function migrate(o){o.migr=Array.isArray(o.migr)?o.migr:[];MIGR.forEach(([k,f])=>{if(!o.migr.includes(k)){f(o);o.migr.push(k);o._mig=true}});return o}
 const PHASE_TXT=n=>n<=1?'Rehab & hypertrophy base: upper body 10–15 reps at 2–3 reps in reserve, slow eccentrics, build the 2-min back-extension hold.':'Build phase: lower body may move to 8–12 reps. Keep upper body at 10–15 until collarbone discomfort has stayed at 0–1/10 for two weeks.';
 
